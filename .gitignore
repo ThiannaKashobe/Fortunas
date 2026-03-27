@@ -1,0 +1,28 @@
+# Environnement
+.env
+.env.example
+
+# Composer / PHP
+/vendor
+/composer.lock
+
+# Node / npm / Vite
+/node_modules
+/package-lock.json
+/vite.config.js
+/vite.config/
+
+# Logs et cache Laravel
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*
+
+# IDE / OS
+/.idea
+/.vscode
+*.swp
+.DS_Store
+Thumbs.db

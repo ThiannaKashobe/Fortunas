@@ -1,0 +1,471 @@
+/* Reset */
+body, h1, h2, h3, p, ul {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navbar */
+/* Sticky navbar style */
+:root {
+  --primary: #0b5ed7;
+}
+
+/* ========== RESET CSS ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: sans-serif;
+}
+
+/* ========== NAVBAR STICKY ========== */
+.sticky-top {
+  position: sticky;
+  top: 0;
+  transition: 0.5s;
+  z-index: 999;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+ /* assure-toi que --primary est bien défini */
+  color: white;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem; /* espace interne, réduit */
+}
+
+/* Contenu de la navbar (logo + liens) */
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Bouton menu hamburger */
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Liens de navigation */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links .nav-link {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-links .nav-link:hover,
+.nav-links .nav-link.active {
+  color: rgba(255, 255, 255, 1);
+}
+
+/* Responsive - Menu hamburger */
+@media (max-width: 991.98px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    display: none;
+    background: var(--primary);
+    padding: 1rem;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links .nav-link {
+    padding: 10px 0;
+  }
+}
+
+/* ========== HERO ========== */
+.hero {
+  background-color: #0a57c3; /* bleu foncé */
+  color: white;
+  padding: 3rem 1.5rem; /* espace autour du contenu */
+  background-image: url('/images/bg-hero.png'); /* fond avec formes */
+  background-size: cover;
+  background-position: center;
+}
+
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centre verticalement */
+  align-items: center;     /* centre horizontalement */
+  text-align: center;      /* centre le texte dans les blocs */
+  height: 100%;            /* ou donne une hauteur fixe si nécessaire */
+  margin: 0 auto;
+}
+
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero-content .hero-text {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-filled {
+  background-color: white;
+  color: #0a57c3;
+  border: none;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  border : 1px solid white;
+  color: white;
+
+}
+.badgeabout {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  border: 1px solid #0a57c3;
+  color: #0a57c3;
+  text-decoration: none; /* 👈 Supprime le soulignement */
+}
+
+/* Sections */
+.section {
+    padding: 3rem 2rem;
+}
+.section.white {
+    background: #fff;
+    color: #000;
+}
+.section.light {
+    background: #f9f9f9;
+    color: #000;
+}
+section.blue {
+    background: #0a57c3;
+    color: white;
+    text-align: center;
+}
+/* Services */
+.services .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+.cardser {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cardser i {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #0b5ed7;
+}
+
+.cardser i:hover {
+  color: white;
+}
+
+.cardser:hover {
+    transform: translateY(-5px);
+    background-color: #0a57c3;
+    color:#f0f0f0;
+
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+
+.card {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+  flex: 1 1 calc(33.333% - 13.33px); /* 3 cards avec 20px entre elles */
+  box-sizing: border-box;
+  border-radius: 8px;
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: white;
+  background: rgba(0, 0, 0, 0.5); /* assombrit l'image */
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.card-overlay h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+}
+
+.card-overlay p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Social Icons */
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #0050fc;
+    border-radius: 50%;
+    margin-right: 10px;
+    color: #0b5ed7;
+    font-size: 18px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.social-iconss a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid ;
+    border-radius: 50%;
+    margin-right: 10px;
+    color: #0b5ed7;
+    font-size: 18px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+.social-icons a:hover {
+    background-color: #0050fc;
+    color: white;
+}
+
+/* Boutons : Hover effects */
+.btn-filled:hover {
+    background: #f0f0f0;
+}
+
+.btn-outline:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.btn-solid:hover {
+    background: #003ecb;
+}
+
+/* Pour <button> avec même style */
+.btn-solid {
+    background: #0050fc;
+    color: #fff;
+    border: none;
+}
+
+/* Footer */
+.footer {
+    background-color: #0e103d;
+    color: white;
+    padding: 50px 20px 20px;
+    font-family: Arial, sans-serif;
+    background-image: url('/images/footer.png'); /* <-- ton image ici */
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-left h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.footer-right h2 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.footer-right p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.social-icons {
+    margin-top: 10px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    font-size: 13px;
+}
+
+.footer-bottom a {
+    color: #6cb2eb;
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    .services .cards {
+        grid-template-columns: 1fr;
+    }
+}
+.centered-text {
+  justify-content: center;     /* centre horizontalement */
+  align-items: center;         /* centre verticalement */               /* prend toute la hauteur de la page */
+  text-align: center;
+  padding: 20px;             /* petit espace pour mobile */
+  box-sizing: border-box;
+}
+
+.centered-text p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 800px;            /* limite la largeur pour lisibilité */
+  color: white;
+}
+.case-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.case-item:hover {
+  transform: scale(1.03);
+}
+
+.case-item img {
+  transition: transform 0.5s ease;
+}
+
+.case-item:hover img {
+  transform: scale(1.1);
+}
+
+.case-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.6); /* Fond sombre semi-transparent */
+  color: #fff;
+  width: 100%;
+  height: 100%;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.case-item:hover .case-overlay {
+  opacity: 1;
+}
